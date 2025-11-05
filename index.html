@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Jhon Julca Barboza</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 2. Definimos la fuente principal y el fondo oscuro */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+        html {
+            font-family: 'Inter', sans-serif;
+        }
+        body {
+            /* Color de fondo base de tu paleta */
+            background-color: #0a0e13;
+            color: #E0E1DD;
+        }
+        /* Pequeño efecto de gradiente en el fondo del héroe */
+        .hero-bg {
+            background-image: linear-gradient(rgba(13, 27, 42, 0.6), rgba(13, 27, 42, 0.9)), url('jhon2.jpeg');
+            background-size: cover;
+            background-position: center top;
+            
+        }
+
+        .font-titulo {
+            font-family: 'Russo One', sans-serif;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="sticky top-0 z-50 w-full bg-black/70 backdrop-blur-md shadow-lg">
+        <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="javascript:void(0)" onclick="mostrarInicio()" class="block">
+                        <img class="h-20 w-auto" src="logo.png" alt="Logo Julca Barboza">
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a id="nav-acerca" href="javascript:void(0)" onclick="mostrarAcerca()" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium hover:bg-blue-500">ACERCA DE MI</a>
+                        <a id="nav-cultura" href="javascript:void(0)" onclick="mostrarCultura()" class="text-gray-300 hover:bg-gray-700 hover:text-white px-3 py-2 rounded-md text-sm font-medium hover:bg-blue-500">CULTURA EMPRESARIAL</a>
+                    </div>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-white hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white">
+                        <span class="sr-only">Abrir menú principal</span>
+                        <svg id="icon-open" class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                        <svg id="icon-close" class="hidden h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <div id="mobile-menu" class="md:hidden hidden shadow-lg">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a id="mobile-nav-acerca" href="javascript:void(0)" class="text-gray-300 hover:bg-gray-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-blue-500">ACERCA DE MI</a>
+                <a id="mobile-nav-cultura" href="javascript:void(0)" class="text-gray-300 hover:bg-gray-700 hover:text-white block px-3 py-2 rounded-md text-base font-medium hover:bg-blue-500">CULTURA EMPRESARIAL</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero-bg min-h-screen flex flex-col justify-center items-center text-center p-4">
+            <div class="max-w-3xl">
+                <h1 class="text-4xl md:text-6xl font-bold text-[#E0E1DD] uppercase font-titulo tracking-wide">
+                    JULCA BARBOZA JHON ROMAIN
+                </h1>
+                <p class="mt-6 text-lg md:text-xl text-[#E0E1DD] font-semibold uppercase tracking-wider leading-relaxed">
+                    SOY ESTUDIANTE DE LA CARRERA DE INGENIERÍA DE SISTEMAS
+                    <br>
+                    TENGO 24 AÑOS
+                </p>
+            </div>
+        </section>
+
+        <section id="acerca" class="py-16 md:py-24 bg-[#0D1B2A] hidden">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <h2 class="text-3xl md:text-4xl font-extrabold text-center text-[#E0E1DD] mb-12">
+                    Acerca de Mí
+                </h2>
+                
+                <div class="bg-[#1B263B] rounded-lg shadow-2xl overflow-hidden p-6 md:p-8">
+                    
+                    <h3 class="text-2xl font-bold text-[#778DA9] mb-4">📌​</h3>
+                    
+                    <p class="text-lg text-[#E0E1DD] leading-relaxed">
+                        Como Ingeniero de Sistemas, Mi compromiso es crear soluciones que dejen una huella positiva y aporten valor. Aunque disfruto del lado técnico de mi trabajo, mi verdadera pasión es sumergirme en problemas complejos para encontrar la mejor manera de resolverlos. Abordo cada proyecto con una mentalidad proactiva, asumiendo la responsabilidad desde el inicio y trabajando mano  a mano con mi equipo para asegurar que el resultado sea de la más alta calidad. Estoy en constante aprendizaje, siempre buscando las mejores maneras de hacer las cosas.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="cultura" class="py-16 md:py-24 bg-[#0D1B2A] hidden">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <h2 class="text-3xl md:text-4xl font-extrabold text-center text-[#E0E1DD] mb-12">
+                    Cultura Empresarial
+                </h2>
+
+                <div class="bg-[#1B263B] rounded-lg shadow-2xl overflow-hidden">
+                    
+                    <div class="p-5 border-b border-[#415A77]">
+                        <button class="accordion-trigger w-full flex justify-between items-center text-left text-2xl font-bold text-[#778DA9] hover:text-[#E0E1DD] transition-colors duration-200">
+                            <span>Unidad 1</span>
+                            <span class="accordion-icon-open">
+                                <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>
+                            </span>
+                            <span class="accordion-icon-close hidden">
+                                <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 15.5 7.5-7.5 7.5 7.5" /></svg>
+                            </span>
+                        </button>
+                        
+                        <ul class="accordion-panel space-y-3 hidden mt-4">
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="semana 1.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 1</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Introducción - Evolución de los negocios y entorno VUCA en las organizaciones.</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="semana 2.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 2</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Empresa - Definición, Administración y Empresa - Tipos de empresa.</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="semana 3.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 3</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Circunstancias de Relleno del Análisis de Microentorno de una empresa.</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="semana 4.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 4</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Planeamiento estratégico de una empresa.</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="cultura empresarial/Unidad 1/semana 5.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 5</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Responsabilidad social empresarial, Desarrollo Sostenible, ODS...</p>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div> 
+            
+                    <div class="p-5 border-t border-[#415A77]">
+                        <button class="accordion-trigger w-full flex justify-between items-center text-left text-2xl font-bold text-[#778DA9] hover:text-[#E0E1DD] transition-colors duration-200">
+                            <span>Unidad 2</span>
+                            <span class="accordion-icon-open">
+                                <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>
+                            </span>
+                            <span class="accordion-icon-close hidden">
+                                <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 15.5 7.5-7.5 7.5 7.5" /></svg>
+                            </span>
+                        </button>
+            
+                        <ul class="accordion-panel space-y-3 hidden mt-4">
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="semana6.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 6</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Modelo de Negocio Business Model Canvas</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="semana7.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 7</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Diseño y Estructura organizacional</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="semana8.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 8</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Gestión de Personas - Funciones y perfiles de puestos. - Etapas de procesos de selección...</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="semana9.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 9</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Contabilidad y finanzas -Diagnóstico sobre ventas, costos y punto de equilibrio.</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="https://docs.google.com/document/d/1NrA5-QYWTcEjTwkj_hgFp8VTpwV4g_sA/edit?usp=sharing&ouid=101817530531444137308&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 10</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Examen parcial II, examen de rezagados y recuperación del EP I.</p>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+            
+                    <div class="p-5 border-t border-[#415A77]">
+                        <button class="accordion-trigger w-full flex justify-between items-center text-left text-2xl font-bold text-[#778DA9] hover:text-[#E0E1DD] transition-colors duration-200">
+                            <span>Unidad 3</span>
+                            <span class="accordion-icon-open">
+                                <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>
+                            </span>
+                            <span class="accordion-icon-close hidden">
+                                <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 15.5 7.5-7.5 7.5 7.5" /></svg>
+                            </span>
+                        </button>
+                        
+                        <ul class="accordion-panel space-y-3 hidden mt-4">
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="cultura empresarial/Unidad 3/semana 11.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 11</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Implementación de la Propuesta de Mejora a través de Design Thinking.</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="cultura empresarial/Unidad 3/semana 12.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 12</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Instrumentos de Propuesta de Mejora para Operaciones - Teoría de...</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="cultura empresarial/Unidad 3/semana 13.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 13</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Instrumentos de Propuesta de Mejora para Personas - T...</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="cultura empresarial/Unidad 3/semana 14.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 14</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Instrumentos de Propuesta de Mejora para Comercialización y Finanzas...</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="cultura empresarial/Unidad 3/semana 15.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 15</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Desarrollo de encuestas de mejora y recomendaciones para el área o...</p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="rounded-lg hover:bg-[#415A77] transition-colors duration-200">
+                                <a href="cultura empresarial/Unidad 3/semana 16.pdf" target="_blank" rel="noopener noreferrer" class="flex items-start p-3">
+                                    <span class="w-8 h-8 text-[#415A77]"><svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20"><path d="M11.2 5.07a.75.75 0 0 0-1.4 0v3.18H7.65a.75.75 0 0 0 0 1.5h2.15v3.18a.75.75 0 0 0 1.4 0v-3.18h2.15a.75.75 0 0 0 0-1.5H11.2V5.07Z"/><path fill-rule="evenodd" d="M4 0a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6.5a.75.75 0 0 0-.22-.53l-6-6a.75.75 0 0 0-.53-.22H4Zm.5 1.5H9v5.25A1.25 1.25 0 0 0 10.25 8h5.25v10.5a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1-.5-.5V1.5ZM10.5 1.5v5h5l-5-5Z" clip-rule="evenodd"/></svg></span>
+                                    <div class="ml-3">
+                                        <h4 class="text-lg font-semibold text-[#E0E1DD]">Sesión 16</h4>
+                                        <p class="text-sm text-[#778DA9]">Tema: Examen de rezago y recuperación del EP2.</p>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+            
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="py-8 bg-black text-center">
+        <p class="text-gray-400 text-sm">
+            Portafolio de Jhon Julca Barboza | Ingeniería de Sistemas
+        </p>
+        <p class="text-gray-500 text-xs mt-1">
+            curso de cultura empresarial
+        </p>
+    </footer>
+
+    <script>
+        // Obtenemos las referencias a las secciones y botones
+        const seccionInicio = document.getElementById('inicio');
+        const seccionAcerca = document.getElementById('acerca');
+        const seccionCultura = document.getElementById('cultura');
+        
+        // Botones de navegación de ESCRITORIO
+        const navAcerca = document.getElementById('nav-acerca');
+        const navCultura = document.getElementById('nav-cultura');
+
+        // Clases de Tailwind para estado activo e inactivo
+        const clasesActivo = ['bg-blue-600', 'text-white'];
+        const clasesInactivo = ['text-gray-300', 'hover:bg-gray-700', 'hover:text-white'];
+
+        // Referencias para menú móvil
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('icon-open');
+        const iconClose = document.getElementById('icon-close');
+        
+        const mobileNavAcerca = document.getElementById('mobile-nav-acerca');
+        const mobileNavCultura = document.getElementById('mobile-nav-cultura');
+
+        function mostrarInicio() {
+            seccionInicio.style.display = 'flex';
+            seccionAcerca.style.display = 'none';
+            seccionCultura.style.display = 'none';
+
+            navAcerca.classList.add(...clasesInactivo);
+            navAcerca.classList.remove(...clasesActivo);
+            navCultura.classList.add(...clasesInactivo);
+            navCultura.classList.remove(...clasesActivo);
+
+            mobileNavAcerca.classList.add('text-gray-300', 'hover:bg-gray-700');
+            mobileNavAcerca.classList.remove('bg-blue-600', 'text-white');
+            mobileNavCultura.classList.add('text-gray-300', 'hover:bg-gray-700');
+            mobileNavCultura.classList.remove('bg-blue-600', 'text-white');
+
+            window.scrollTo(0, 0);
+        }
+
+        function mostrarCultura() {
+            seccionInicio.style.display = 'none';
+            seccionAcerca.style.display = 'none';
+            seccionCultura.style.display = 'block';
+
+            navCultura.classList.add(...clasesActivo);
+            navCultura.classList.remove(...clasesInactivo);
+            navAcerca.classList.add(...clasesInactivo);
+            navAcerca.classList.remove(...clasesActivo);
+            
+            mobileNavCultura.classList.add('bg-blue-600', 'text-white');
+            mobileNavCultura.classList.remove('text-gray-300', 'hover:bg-gray-700');
+            mobileNavAcerca.classList.add('text-gray-300', 'hover:bg-gray-700');
+            mobileNavAcerca.classList.remove('bg-blue-600', 'text-white');
+
+            window.scrollTo(0, 0);
+        }
+
+        function mostrarAcerca() {
+            seccionInicio.style.display = 'none';
+            seccionCultura.style.display = 'none';
+            seccionAcerca.style.display = 'block';
+
+            navAcerca.classList.add(...clasesActivo);
+            navAcerca.classList.remove(...clasesInactivo);
+            navCultura.classList.add(...clasesInactivo);
+            navCultura.classList.remove(...clasesActivo);
+            
+            mobileNavAcerca.classList.add('bg-blue-600', 'text-white');
+            mobileNavAcerca.classList.remove('text-gray-300', 'hover:bg-gray-700');
+            mobileNavCultura.classList.add('text-gray-300', 'hover:bg-gray-700');
+            mobileNavCultura.classList.remove('bg-blue-600', 'text-white');
+
+            window.scrollTo(0, 0);
+        }
+
+        // --- Script para Menú Móvil ---
+        function closeMobileMenu() {
+            mobileMenu.classList.add('hidden');
+            iconOpen.classList.remove('hidden');
+            iconOpen.classList.add('block');
+            iconClose.classList.add('hidden');
+            iconClose.classList.remove('block');
+        }
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            iconOpen.classList.toggle('hidden');
+            iconOpen.classList.toggle('block');
+            iconClose.classList.toggle('hidden');
+            iconClose.classList.toggle('block');
+        });
+
+        mobileNavAcerca.addEventListener('click', () => {
+            mostrarAcerca();
+            closeMobileMenu();
+        });
+
+        mobileNavCultura.addEventListener('click', () => {
+            mostrarCultura();
+            closeMobileMenu();
+        });
+
+        // --- INICIO: Script para Acordeón de Unidades ---
+        const allTriggers = document.querySelectorAll('.accordion-trigger');
+
+        allTriggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const panel = trigger.nextElementSibling;
+                const iconOpen = trigger.querySelector('.accordion-icon-open');
+                const iconClose = trigger.querySelector('.accordion-icon-close');
+
+                panel.classList.toggle('hidden');
+                iconOpen.classList.toggle('hidden');
+                iconClose.classList.toggle('hidden');
+            });
+        });
+        // --- FIN: Script para Acordeón de Unidades ---
+
+    </script>
+
+</body>
+</html>
